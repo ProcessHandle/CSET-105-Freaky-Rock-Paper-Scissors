@@ -1,0 +1,298 @@
+@keyframes Skibidi {
+    0% {
+        transform: translateX(25%);
+        width: 18%;
+    }
+
+    25% {
+        width: 20%;
+    }
+
+    50% {
+        transform: translateX(-25%);
+        width: 18%;
+    }
+
+    75% {
+        width: 20%;
+    }
+
+    100% {
+        transform: translateX(25%);
+        width: 18%;
+    }
+}
+
+@keyframes SkibidiWin
+{
+    0% {
+        transform: translateX(75%);
+        width: 10%;
+    }
+
+    25% {
+        width: 25%;
+    }
+
+    50% {
+        transform: translateX(-75%);
+        width: 10%;
+    }
+
+    75% {
+        width: 25%;
+    }
+
+    100% {
+        transform: translateX(75%);
+        width: 10%;
+    }
+}
+
+@keyframes SkibidiLose
+{
+    0% {
+        transform: translateX(2%);
+        width: 19%;
+    }
+
+    25% {
+        width: 20%;
+    }
+
+    50% {
+        transform: translateX(-2%);
+        width: 19%;
+    }
+
+    75% {
+        width: 20%;
+    }
+
+    100% {
+        transform: translateX(2%);
+        width: 19%;
+    }
+}
+
+@keyframes pp {
+    0% {
+        background-position: 0% 50%;
+        text-shadow: 0 0 10px #ff0000, 0 0 20px #ff8800, 0 0 40px #ffff00;
+    }
+
+    50% {
+        background-position: 100% 50%;
+        text-shadow: 0 0 20px #ffff00, 0 0 40px #00ff00, 0 0 60px #ff0000;
+    }
+
+    100% {
+        background-position: 0% 50%;
+        text-shadow: 0 0 10px #ff0000, 0 0 20px #ff8800, 0 0 40px #ffff00;
+    }
+}
+
+@keyframes pb {
+    0% {
+        border-color: #ff0000;
+    }
+
+    33.33%{
+        border-color: #ffff00;
+    }
+
+    66.66%{
+        border-color: #00ff00;
+    }
+
+    100% {
+        border-color: #ff0000;
+    }
+}
+
+@keyframes RotatoRotata {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(180deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+html
+{
+    scroll-behavior: smooth;
+}
+
+body {
+    text-align: center;
+    background: linear-gradient(to bottom, #d2b48c, #ede8d0, #ede8d0, #d2b48c);
+    height: 100%;
+    font-family: papyrus;
+    width: 80%;
+    margin-left: 20%;
+}
+
+#sidebar
+{
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 20%;
+    height: 100%;
+    box-shadow: 10px -15px 25px -20px black;
+}
+
+.Freaky
+{
+    font-size: xx-small;
+    color: gray;
+}
+
+header {
+    height: 30vw;
+}
+
+article div {
+    padding: 15px;
+}
+
+#Thumbnail {
+    animation: Skibidi 1s infinite;
+    position: relative;
+}
+
+.Rock,
+.Paper,
+.Scissors,
+.Nuke {
+    border: solid black 2px;
+    transition: 0.5s;
+    background-position: 50%;
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+.Rock {
+    background-image: url("img/Rock.webp");
+}
+
+.Paper {
+    background-image: url("img/Paper.webp");
+}
+
+.Scissors {
+    background-image: url("img/Scissors.webp");
+}
+
+.Nuke {
+    background-image: url("img/Nuke.webp");
+    display: none;
+}
+
+.Rock:hover,
+.Paper:hover,
+.Scissors:hover,
+.Nuke:hover {
+    background-size: 125%;
+}
+
+.Rock:active,
+.Paper:active,
+.Scissors:active,
+.Nuke:active {
+    animation: RotatoRotata 0.5s linear infinite;
+    background-size: 120%;
+}
+
+.Nuke p {
+    font-weight: 900;
+    background: linear-gradient(90deg, #ff0000, #ffff00, #00ff00, #ff0000);
+    background-size: 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: pp 3s linear infinite;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.Nuke {
+    animation: pb 3s linear infinite;
+}
+
+#buttons button {
+    padding: 0;
+    margin: 0;
+    width: 200px;
+    height: 290px;
+}
+
+#buttons button p {
+    font-weight: 900;
+    color: white;
+    -webkit-text-stroke: tan 1px;
+    margin-top: 250px;
+    letter-spacing: 1.25px;
+}
+
+#inputArea #Input {
+    background-color: transparent;
+    border: dashed black 2px;
+    padding: 0;
+    margin: 0;
+    width: 200px;
+    height: 290px;
+}
+
+#inputArea #Input p {
+    border: none;
+    font-weight: 900;
+    color: white;
+    -webkit-text-stroke: grey 1px;
+    margin-top: 250px;
+    letter-spacing: 1.25px;
+}
+
+#ComputerArea #Cpu {
+    background-color: transparent;
+    border: dashed black 2px;
+    padding: 0;
+    margin: 0;
+    width: 200px;
+    height: 290px;
+}
+
+#ComputerArea #Cpu p {
+    border: none;
+    font-weight: 900;
+    color: white;
+    -webkit-text-stroke: grey 1px;
+    margin-top: 250px;
+    letter-spacing: 1.25px;
+}
+
+#InputOutput *
+{
+    display: inline;
+}
+
+#InputOutput * p
+{
+    position: relative;
+    bottom: -120px;
+}
+
+#aa {
+    border-bottom: 2px solid rgb(201, 143, 67);
+    display: inline-block
+}
+
+#ab {
+    border-bottom: 2px solid rgb(201, 143, 67);
+    display: inline-block
+}
